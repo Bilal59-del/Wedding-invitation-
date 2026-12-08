@@ -1,0 +1,1169 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aishwarya & Rupesh | Wedding Invitation — 27.12.2026</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Playfair Display, Cormorant Garamond, Noto Serif Devanagari & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            royal: {
+              maroon: '#4A0E17',
+              burgundy: '#6B1420',
+              crimson: '#8B1E2E',
+              ivory: '#FBF7F0',
+              cream: '#F4ECE1',
+              gold: '#D4AF37',
+              champagne: '#F3E5AB',
+              goldDark: '#9E7618',
+              charcoal: '#2A1D1F'
+            }
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', '"Noto Serif Devanagari"', 'serif'],
+            serif: ['"Cormorant Garamond"', '"Noto Serif Devanagari"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '"Noto Serif Devanagari"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* CRITICAL FIX: Unrestricted vertical scrolling across all mobile browsers & standalone files */
+    html, body {
+      overflow-y: auto !important;
+      overflow-x: hidden;
+      min-height: 100vh;
+      height: auto !important;
+      -webkit-overflow-scrolling: touch;
+      background-color: #2B070C;
+      background-image: radial-gradient(circle at 50% 0%, #59111B 0%, #240509 100%);
+      color: #2A1D1F;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* Mobile Invitation Card Shell (No overflow-y clipping!) */
+    .mobile-shell {
+      width: 100%;
+      max-width: 480px;
+      margin: 0 auto;
+      background-color: #FBF7F0;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.65);
+      position: relative;
+      height: auto;
+      min-height: 100vh;
+    }
+
+    /* Subtle Mandala Watermark Background */
+    .mandala-bg {
+      background-image: url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23D4AF37' stroke-width='0.6' stroke-opacity='0.14'%3E%3Ccircle cx='60' cy='60' r='50'/%3E%3Ccircle cx='60' cy='60' r='36'/%3E%3Ccircle cx='60' cy='60' r='22'/%3E%3Cpath d='M60 10 L65 25 L60 40 L55 25 Z M60 110 L65 95 L60 80 L55 95 Z M10 60 L25 65 L40 60 L25 55 Z M110 60 L95 65 L80 60 L95 55 Z'/%3E%3Cpath d='M24.6 24.6 L38.8 31.7 L45.9 45.9 L31.7 38.8 Z M95.4 95.4 L81.2 88.3 L74.1 74.1 L88.3 81.2 Z M95.4 24.6 L88.3 38.8 L74.1 45.9 L81.2 31.7 Z M24.6 95.4 L31.7 81.2 L45.9 74.1 L38.8 88.3 Z'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    /* Thin Gold Mughal Arch Frame */
+    .mughal-arch {
+      border-radius: 220px 220px 26px 26px;
+      border: 1.5px solid rgba(212, 175, 55, 0.9);
+      box-shadow:
+        0 0 0 5px rgba(74, 14, 23, 0.88),
+        0 0 0 6.5px rgba(212, 175, 55, 0.45),
+        0 20px 45px rgba(0, 0, 0, 0.45);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .mughal-arch-inner {
+      border-radius: 212px 212px 20px 20px;
+      border: 1px solid rgba(243, 229, 171, 0.45);
+    }
+
+    /* Slow Ken Burns Zoom Animation for Photo #1 in Hero Arch */
+    @keyframes kenBurnsSlow {
+      0% {
+        transform: scale(1) translate(0, 0);
+      }
+      50% {
+        transform: scale(1.15) translate(-1.5%, -1.5%);
+      }
+      100% {
+        transform: scale(1) translate(0, 0);
+      }
+    }
+
+    .hero-ken-burns {
+      animation: kenBurnsSlow 22s ease-in-out infinite;
+      filter: blur(2.5px) brightness(0.6) saturate(1.15);
+    }
+
+    /* Gold Foil Text Gradient */
+    .gold-foil {
+      background: linear-gradient(135deg, #FCEABB 0%, #D4AF37 45%, #F8B500 72%, #FFF3C4 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 2px 14px rgba(212, 175, 55, 0.25);
+    }
+
+    .gold-foil-dark {
+      background: linear-gradient(135deg, #8A5E10 0%, #C59B27 50%, #754E0B 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Subtle Musical Note Pulse */
+    @keyframes noteFloat {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(-2.5px) rotate(8deg); }
+    }
+    .music-note-anim {
+      display: inline-block;
+      animation: noteFloat 1.8s ease-in-out infinite;
+    }
+
+    /* Non-blocking Petal & Celebration Canvas */
+    #petals-canvas {
+      position: fixed;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100%;
+      max-width: 480px;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 30;
+    }
+
+    /* Section Scroll Offset so Sticky Top Bar Doesn't Cover Titles */
+    section[id] {
+      scroll-margin-top: 62px;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-royal-gold selection:text-royal-maroon">
+
+  <!-- Ambient Floating Rose & Gold Petals (pointer-events: none) -->
+  <canvas id="petals-canvas"></canvas>
+
+  <!-- Main Mobile Invitation Container -->
+  <main class="mobile-shell mandala-bg pb-28">
+
+    <!-- =========================================================
+         STICKY TOP BAR: TRI-LINGUAL SWITCHER & "OUR SONG ♪" BUTTON
+    ========================================================== -->
+    <header class="sticky top-0 z-40 px-3.5 py-2.5 bg-royal-maroon/95 backdrop-blur-md border-b border-royal-gold/35 flex items-center justify-between gap-2 shadow-md">
+      <!-- Language Switcher: English / हिंदी / Hinglish -->
+      <div class="inline-flex items-center bg-black/35 p-0.5 rounded-full border border-royal-gold/40" role="group" aria-label="Language Switcher">
+        <button type="button" onclick="setLanguage('en')" id="btn-lang-en" class="lang-btn px-2.5 py-1 rounded-full text-[11px] font-semibold tracking-wide transition-all bg-royal-gold text-royal-maroon shadow">
+          English
+        </button>
+        <button type="button" onclick="setLanguage('hi')" id="btn-lang-hi" class="lang-btn px-2.5 py-1 rounded-full text-[11px] font-semibold transition-all text-royal-champagne/85 hover:text-white">
+          हिंदी
+        </button>
+        <button type="button" onclick="setLanguage('hg')" id="btn-lang-hg" class="lang-btn px-2.5 py-1 rounded-full text-[11px] font-semibold tracking-wide transition-all text-royal-champagne/85 hover:text-white">
+          Hinglish
+        </button>
+      </div>
+
+      <!-- "Our Song ♪" YouTube Pill Button -->
+      <a href="https://youtu.be/Glhmg77LfAo?si=PxyyKX189maicvPl"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-royal-goldDark via-royal-gold to-royal-goldDark text-royal-maroon text-[11px] font-bold tracking-wide shadow-md hover:brightness-110 active:scale-95 transition-all">
+        <span data-i18n="ourSongBtn">Our Song</span>
+        <span class="music-note-anim text-xs">♪</span>
+      </a>
+    </header>
+
+    <!-- =========================================================
+         SECTION 1: HERO ARCH, COUPLE & PARENTS, LIVE COUNTDOWN
+    ========================================================== -->
+    <section id="sec-home" class="relative pt-5 pb-8 px-4 bg-gradient-to-b from-royal-maroon via-royal-burgundy to-royal-ivory">
+      
+      <!-- Sacred Invocation -->
+      <div class="text-center mb-4">
+        <div class="inline-flex flex-col items-center">
+          <svg class="w-9 h-9 text-royal-gold mb-1 drop-shadow" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="32" cy="32" r="28" stroke-dasharray="3 2"/>
+            <path d="M32 14C26 14 22 18 22 23C22 27 25 29 29 30C25 32 23 36 25 41C27 46 33 47 36 44C38 42 37 39 35 39C33 39 32 41 34 42" stroke-linecap="round"/>
+            <path d="M26 21H38M32 11V14M20 32H16M48 32H44" stroke-linecap="round"/>
+          </svg>
+          <p data-i18n="sacredInvocation" class="text-[11px] uppercase tracking-[0.22em] text-royal-champagne/90 font-medium">
+            || Shree Ganeshaya Namah ||
+          </p>
+        </div>
+      </div>
+
+      <!-- Thin Gold Mughal Arch Frame with Photo #1 Soft, Blurred & Slowly Zooming -->
+      <div class="mughal-arch w-full aspect-[3/4.1] max-w-[390px] mx-auto bg-royal-maroon shadow-2xl">
+        <img
+          src="GEM_PHOTO_A0B89A8F-31F5-4869-AEE9-FE0613E0313A_L0_001_61C7C000-087F-434B-9BC0-DE8746838F12_BTP01628.jpeg"
+          onerror="this.src='https://placehold.co/800x1100/4A0E17/D4AF37?text=Aishwarya+%26+Rupesh'"
+          alt="Aishwarya and Rupesh"
+          class="hero-ken-burns absolute inset-0 w-full h-full object-cover object-center"
+        />
+
+        <!-- Royal Gradient Overlay for High-Contrast Typography -->
+        <div class="absolute inset-0 bg-gradient-to-b from-royal-maroon/55 via-royal-maroon/35 to-royal-maroon/92"></div>
+
+        <!-- Inner Fine Gold Arch Border & Typography -->
+        <div class="mughal-arch-inner absolute inset-2.5 flex flex-col items-center justify-between py-7 px-4 text-center">
+          <div class="mt-2">
+            <span data-i18n="weddingInviteTag" class="inline-block px-3.5 py-1 rounded-full border border-royal-gold/55 bg-black/30 backdrop-blur-xs text-[10px] uppercase tracking-[0.24em] text-royal-champagne">
+              Wedding Invitation
+            </span>
+          </div>
+
+          <!-- Couple Names -->
+          <div class="my-auto py-2">
+            <p data-i18n="togetherWithFamilies" class="font-serif italic text-base text-royal-champagne/95 mb-1.5">
+              Together with their beloved families
+            </p>
+            <h1 class="font-display text-4xl sm:text-[42px] leading-tight font-bold gold-foil tracking-wide">
+              <span data-i18n="brideName">Aishwarya</span>
+            </h1>
+            <div class="flex items-center justify-center gap-3 my-1">
+              <span class="h-[1px] w-10 bg-gradient-to-r from-transparent to-royal-gold"></span>
+              <span class="font-serif italic text-2xl text-royal-champagne">&amp;</span>
+              <span class="h-[1px] w-10 bg-gradient-to-l from-transparent to-royal-gold"></span>
+            </div>
+            <h1 class="font-display text-4xl sm:text-[42px] leading-tight font-bold gold-foil tracking-wide">
+              <span data-i18n="groomName">Rupesh</span>
+            </h1>
+          </div>
+
+          <!-- Wedding Date & Pheras Pill inside Arch -->
+          <div class="w-full pt-3 border-t border-royal-gold/40">
+            <p data-i18n="heroDate" class="font-serif text-lg font-semibold tracking-wider text-white">
+              Sunday, 27 December 2026
+            </p>
+            <p data-i18n="heroPheras" class="text-[11px] uppercase tracking-[0.18em] text-royal-champagne mt-0.5">
+              Sacred Pheras at 12:35 PM • Salai Mandapam
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Live Countdown Card -->
+      <div class="max-w-[390px] mx-auto -mt-6 relative z-20 px-2">
+        <div class="bg-royal-ivory/95 backdrop-blur-md rounded-2xl p-4 border border-royal-gold/55 shadow-xl text-center">
+          <p data-i18n="countdownLabel" class="text-[10px] uppercase tracking-[0.22em] text-royal-burgundy font-bold mb-2.5">
+            Counting Down To Sacred Pheras
+          </p>
+          <div class="grid grid-cols-4 gap-2">
+            <div class="bg-royal-cream rounded-xl py-2 px-1 border border-royal-gold/35">
+              <span id="cd-days" class="block font-display text-xl font-bold text-royal-maroon">00</span>
+              <span data-i18n="days" class="text-[10px] uppercase tracking-wider text-royal-charcoal/75">Days</span>
+            </div>
+            <div class="bg-royal-cream rounded-xl py-2 px-1 border border-royal-gold/35">
+              <span id="cd-hours" class="block font-display text-xl font-bold text-royal-maroon">00</span>
+              <span data-i18n="hours" class="text-[10px] uppercase tracking-wider text-royal-charcoal/75">Hours</span>
+            </div>
+            <div class="bg-royal-cream rounded-xl py-2 px-1 border border-royal-gold/35">
+              <span id="cd-mins" class="block font-display text-xl font-bold text-royal-maroon">00</span>
+              <span data-i18n="mins" class="text-[10px] uppercase tracking-wider text-royal-charcoal/75">Mins</span>
+            </div>
+            <div class="bg-royal-cream rounded-xl py-2 px-1 border border-royal-gold/35">
+              <span id="cd-secs" class="block font-display text-xl font-bold text-royal-maroon">00</span>
+              <span data-i18n="secs" class="text-[10px] uppercase tracking-wider text-royal-charcoal/75">Secs</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bride & Groom Family Blessing Card -->
+      <div class="max-w-[390px] mx-auto mt-6 px-2">
+        <div class="bg-white/95 rounded-3xl p-6 border border-royal-gold/45 shadow-md text-center">
+          <span data-i18n="familySub" class="text-[10px] uppercase tracking-[0.24em] text-royal-crimson font-bold">
+            With Heavenly Blessings
+          </span>
+          <h2 data-i18n="familyHeading" class="font-display text-2xl font-bold gold-foil-dark mt-1">
+            Two Souls, Two Families
+          </h2>
+          <p data-i18n="inviteIntro" class="font-serif text-base text-royal-charcoal/85 mt-2 leading-relaxed">
+            With the blessings of the Almighty and our elders, we joyfully invite you to grace the auspicious union of
+          </p>
+
+          <div class="mt-5 space-y-4">
+            <!-- Bride -->
+            <div class="p-4 rounded-2xl bg-royal-cream/80 border border-royal-gold/35">
+              <span data-i18n="brideLabel" class="text-[10px] uppercase tracking-[0.2em] text-royal-crimson font-bold">
+                The Bride
+              </span>
+              <h3 data-i18n="brideFullName" class="font-display text-2xl font-bold text-royal-maroon mt-0.5">
+                Aishwarya
+              </h3>
+              <p data-i18n="brideParents" class="font-serif text-base text-royal-charcoal/90 mt-1">
+                Daughter of <strong class="font-semibold text-royal-maroon">Kusum &amp; Rajeshwar Hampalle</strong>
+              </p>
+            </div>
+
+            <!-- Ornamental Divider -->
+            <div class="flex items-center justify-center gap-3">
+              <span class="h-[1px] w-12 bg-royal-gold/50"></span>
+              <span class="font-serif italic text-xl text-royal-goldDark font-bold">&amp;</span>
+              <span class="h-[1px] w-12 bg-royal-gold/50"></span>
+            </div>
+
+            <!-- Groom -->
+            <div class="p-4 rounded-2xl bg-royal-cream/80 border border-royal-gold/35">
+              <span data-i18n="groomLabel" class="text-[10px] uppercase tracking-[0.2em] text-royal-crimson font-bold">
+                The Groom
+              </span>
+              <h3 data-i18n="groomFullName" class="font-display text-2xl font-bold text-royal-maroon mt-0.5">
+                Rupesh
+              </h3>
+              <p data-i18n="groomParents" class="font-serif text-base text-royal-charcoal/90 mt-1">
+                Son of <strong class="font-semibold text-royal-maroon">Sheela &amp; Ramakant Kadge</strong>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 2: "OUR STORY" INTERACTIVE 3-PHOTO CAROUSEL
+    ========================================================== -->
+    <section id="sec-story" class="px-4 py-8 bg-royal-cream/80 border-y border-royal-gold/35">
+      <div class="text-center mb-5">
+        <span data-i18n="memoriesSub" class="text-[10px] uppercase tracking-[0.24em] text-royal-crimson font-bold">
+          Captured Moments
+        </span>
+        <h2 data-i18n="ourStoryTitle" class="font-display text-2xl font-bold gold-foil-dark mt-0.5">
+          Our Story
+        </h2>
+      </div>
+
+      <!-- Swipeable & Button-Controlled Carousel -->
+      <div class="relative max-w-[390px] mx-auto">
+        <div id="story-carousel" class="overflow-hidden rounded-3xl border-2 border-royal-gold/65 shadow-xl bg-royal-maroon relative">
+          <div id="carousel-track" class="flex transition-transform duration-500 ease-out">
+            
+            <!-- Slide 1: Photo #1 (Pink Lotus Close-Up Portrait) -->
+            <div class="w-full shrink-0 relative">
+              <div class="aspect-[3/4.1] w-full overflow-hidden bg-[#D5C9C3]">
+                <img
+                  src="GEM_PHOTO_A0B89A8F-31F5-4869-AEE9-FE0613E0313A_L0_001_61C7C000-087F-434B-9BC0-DE8746838F12_BTP01628.jpeg"
+                  onerror="this.src='https://placehold.co/800x1080/4A0E17/F3E5AB?text=Home+Within'"
+                  alt="Aishwarya and Rupesh - Home Within"
+                  class="w-full h-full object-cover object-center"
+                />
+              </div>
+              <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 via-black/45 to-transparent p-5 pt-14 text-center">
+                <span class="inline-block text-[10px] uppercase tracking-[0.2em] text-royal-champagne mb-1">01 / 03</span>
+                <p data-i18n="caption1" class="font-serif italic text-xl text-white">
+                  "In each other's eyes, we found our home within."
+                </p>
+              </div>
+            </div>
+
+            <!-- Slide 2: Photo #2 (Cream & Gold Embrace) -->
+            <div class="w-full shrink-0 relative">
+              <div class="aspect-[3/4.1] w-full overflow-hidden bg-royal-maroon">
+                <img
+                  src="GEM_PHOTO_740B1E47-9E2E-49AC-A5EC-56E76ADC84B3_L0_001_822DB029-1DDB-494D-AC8C-C773D1DC7156_233A0670.jpeg"
+                  onerror="this.src='https://placehold.co/800x1080/6B1420/F3E5AB?text=Together+Forever'"
+                  alt="Aishwarya and Rupesh - Embrace"
+                  class="w-full h-full object-cover object-top"
+                />
+              </div>
+              <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 via-black/45 to-transparent p-5 pt-14 text-center">
+                <span class="inline-block text-[10px] uppercase tracking-[0.2em] text-royal-champagne mb-1">02 / 03</span>
+                <p data-i18n="caption2" class="font-serif italic text-xl text-white">
+                  "Wrapped in warmth, laughter, and endless grace."
+                </p>
+              </div>
+            </div>
+
+            <!-- Slide 3: Photo #3 (Scenic Hilltop & Vintage Mirror) -->
+            <div class="w-full shrink-0 relative">
+              <div class="aspect-[3/4.1] w-full overflow-hidden bg-royal-maroon">
+                <img
+                  src="GEM_PHOTO_68FC180B-3751-4DFC-8720-496FE06315A7_L0_001_0BF8E0EF-9278-45E9-A961-FD332942CBDF_233A0540.jpeg"
+                  onerror="this.src='https://placehold.co/800x1080/4A0E17/D4AF37?text=27.12.2026'"
+                  alt="Aishwarya and Rupesh - Hilltop Portrait"
+                  class="w-full h-full object-cover object-center"
+                />
+              </div>
+              <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 via-black/45 to-transparent p-5 pt-14 text-center">
+                <span class="inline-block text-[10px] uppercase tracking-[0.2em] text-royal-champagne mb-1">03 / 03</span>
+                <p data-i18n="caption3" class="font-serif italic text-xl text-white">
+                  "From serene hills to the sacred mandap — 27.12.2026."
+                </p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Left / Right Touch Arrows -->
+          <button type="button" onclick="moveSlide(-1)" aria-label="Previous photo" class="absolute left-2.5 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-black/45 backdrop-blur-xs border border-royal-gold/55 text-white flex items-center justify-center hover:bg-royal-maroon active:scale-90 transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5"/></svg>
+          </button>
+          <button type="button" onclick="moveSlide(1)" aria-label="Next photo" class="absolute right-2.5 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-black/45 backdrop-blur-xs border border-royal-gold/55 text-white flex items-center justify-center hover:bg-royal-maroon active:scale-90 transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"/></svg>
+          </button>
+        </div>
+
+        <!-- Indicator Dots -->
+        <div class="flex items-center justify-center gap-2 mt-4">
+          <button type="button" onclick="goToSlide(0)" class="carousel-dot w-6 h-2 rounded-full bg-royal-maroon transition-all" aria-label="Photo 1"></button>
+          <button type="button" onclick="goToSlide(1)" class="carousel-dot w-2 h-2 rounded-full bg-royal-gold/55 transition-all" aria-label="Photo 2"></button>
+          <button type="button" onclick="goToSlide(2)" class="carousel-dot w-2 h-2 rounded-full bg-royal-gold/55 transition-all" aria-label="Photo 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: WEDDING FESTIVITIES & DRESS CODES
+    ========================================================== -->
+    <section id="sec-events" class="px-4 py-9">
+      <div class="text-center mb-6">
+        <span data-i18n="itinerarySub" class="text-[10px] uppercase tracking-[0.24em] text-royal-crimson font-bold">
+          Auspicious Celebrations
+        </span>
+        <h2 data-i18n="eventsHeading" class="font-display text-2xl font-bold gold-foil-dark mt-0.5">
+          Wedding Festivities
+        </h2>
+        <p data-i18n="venueBadge" class="text-xs text-royal-charcoal/80 mt-1">
+          All ceremonies hosted at <strong class="text-royal-maroon">Salai Mandapam</strong>
+        </p>
+      </div>
+
+      <div class="space-y-4">
+        
+        <!-- Function 1: Carnival — Saturday, 26 Dec 2026 | 2:00 PM | Wear Pink -->
+        <div class="bg-white rounded-2xl p-5 border border-royal-gold/45 shadow-md">
+          <div class="flex items-start justify-between gap-3">
+            <div>
+              <span data-i18n="day1Date" class="inline-block px-2.5 py-0.5 rounded-md bg-pink-50 text-pink-800 border border-pink-200 text-[11px] font-semibold">
+                Saturday, 26 Dec 2026
+              </span>
+              <h3 data-i18n="event1Title" class="font-display text-xl font-bold text-royal-maroon mt-1.5">
+                Carnival
+              </h3>
+            </div>
+            <div class="text-right shrink-0">
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-royal-cream text-royal-maroon text-xs font-bold border border-royal-gold/35">
+                <svg class="w-3.5 h-3.5 text-royal-goldDark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                2:00 PM
+              </span>
+            </div>
+          </div>
+
+          <p data-i18n="event1Desc" class="font-serif text-base text-royal-charcoal/85 mt-2">
+            An afternoon of vibrant music, laughter, games &amp; joyous celebrations to kick off the wedding festivities.
+          </p>
+
+          <div class="mt-3.5 pt-3 border-t border-royal-cream flex items-center justify-between text-xs">
+            <span class="text-royal-charcoal/75 flex items-center gap-1">
+              <svg class="w-3.5 h-3.5 text-royal-crimson" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              <span data-i18n="venueShort">Salai Mandapam</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 font-semibold text-royal-maroon">
+              <span class="w-3.5 h-3.5 rounded-full bg-pink-500 border border-pink-700/30 shadow-inner"></span>
+              <span data-i18n="dress1">Wear Pink</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Function 2: Haldi — Saturday, 26 Dec 2026 | 6:00 PM | Wear Yellow & Green Kurta -->
+        <div class="bg-white rounded-2xl p-5 border border-royal-gold/45 shadow-md">
+          <div class="flex items-start justify-between gap-3">
+            <div>
+              <span data-i18n="day1Date" class="inline-block px-2.5 py-0.5 rounded-md bg-amber-50 text-amber-800 border border-amber-200 text-[11px] font-semibold">
+                Saturday, 26 Dec 2026
+              </span>
+              <h3 data-i18n="event2Title" class="font-display text-xl font-bold text-royal-maroon mt-1.5">
+                Haldi
+              </h3>
+            </div>
+            <div class="text-right shrink-0">
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-royal-cream text-royal-maroon text-xs font-bold border border-royal-gold/35">
+                <svg class="w-3.5 h-3.5 text-royal-goldDark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                6:00 PM
+              </span>
+            </div>
+          </div>
+
+          <p data-i18n="event2Desc" class="font-serif text-base text-royal-charcoal/85 mt-2">
+            Marigold blooms, sacred turmeric blessings, and dhol beats as we shower the bride &amp; groom with golden glow.
+          </p>
+
+          <div class="mt-3.5 pt-3 border-t border-royal-cream flex items-center justify-between text-xs">
+            <span class="text-royal-charcoal/75 flex items-center gap-1">
+              <svg class="w-3.5 h-3.5 text-royal-crimson" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              <span data-i18n="venueShort">Salai Mandapam</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 font-semibold text-royal-maroon">
+              <span class="w-3.5 h-3.5 rounded-full bg-amber-400 border border-amber-600/30 shadow-inner"></span>
+              <span class="w-3.5 h-3.5 rounded-full bg-emerald-600 border border-emerald-800/30 -ml-2 shadow-inner"></span>
+              <span data-i18n="dress2">Wear Yellow &amp; Green Kurta</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Function 3: Baraat & Pheras — Sunday, 27 Dec 2026 | 12:35 PM | Festive Red & Golden -->
+        <div class="bg-gradient-to-br from-royal-maroon to-royal-burgundy text-white rounded-2xl p-5 border-2 border-royal-gold shadow-xl relative overflow-hidden">
+          <div class="flex items-start justify-between gap-3">
+            <div>
+              <span data-i18n="day2Date" class="inline-block px-2.5 py-0.5 rounded-md bg-royal-gold/20 text-royal-champagne border border-royal-gold/45 text-[11px] font-semibold">
+                Sunday, 27 Dec 2026
+              </span>
+              <h3 data-i18n="event3Title" class="font-display text-xl font-bold text-royal-champagne mt-1.5">
+                Baraat &amp; Pheras
+              </h3>
+            </div>
+            <div class="text-right shrink-0">
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-royal-gold text-royal-maroon text-xs font-extrabold shadow">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                12:35 PM
+              </span>
+            </div>
+          </div>
+
+          <p data-i18n="event3Desc" class="font-serif text-base text-royal-ivory/95 mt-2">
+            A royal Baraat procession followed by the sacred Vedic Pheras around the holy fire as Aishwarya &amp; Rupesh unite forever.
+          </p>
+
+          <div class="mt-3.5 pt-3 border-t border-royal-gold/30 flex items-center justify-between text-xs">
+            <span class="text-royal-champagne/90 flex items-center gap-1">
+              <svg class="w-3.5 h-3.5 text-royal-gold" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              <span data-i18n="venueShort">Salai Mandapam</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 font-semibold text-royal-champagne">
+              <span class="w-3.5 h-3.5 rounded-full bg-red-600 border border-white/40"></span>
+              <span class="w-3.5 h-3.5 rounded-full bg-royal-gold border border-white/40 -ml-2"></span>
+              <span data-i18n="dress3">Festive Red &amp; Golden</span>
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: VENUE DIRECTIONS, CALENDAR & RSVP / BLESSINGS
+    ========================================================== -->
+    <section id="sec-venue" class="px-4 py-4 space-y-6">
+      
+      <!-- Venue & Google Maps Card -->
+      <div class="bg-white rounded-3xl p-6 border border-royal-gold/55 shadow-lg text-center">
+        <div class="w-12 h-12 mx-auto mb-3 rounded-full bg-royal-cream border border-royal-gold/50 flex items-center justify-center text-royal-maroon">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+          </svg>
+        </div>
+
+        <span data-i18n="venueSub" class="text-[10px] uppercase tracking-[0.22em] text-royal-crimson font-bold">
+          Wedding Venue
+        </span>
+        <h3 data-i18n="venueFullTitle" class="font-display text-2xl font-bold text-royal-maroon mt-1">
+          Salai Mandapam
+        </h3>
+        <p data-i18n="venueNote" class="font-serif text-base text-royal-charcoal/80 mt-1 mb-5">
+          Tap below for step-by-step navigation to the celebration venue
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-2.5 justify-center">
+          <!-- Google Maps Get Directions -->
+          <a href="https://maps.app.goo.gl/rTPtxMGwjvetcbce9?g_st=ic"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-royal-maroon text-royal-champagne font-semibold text-xs uppercase tracking-wider shadow-md hover:bg-royal-burgundy active:scale-95 transition">
+            <svg class="w-4 h-4 text-royal-gold" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+            </svg>
+            <span data-i18n="openMapsBtn">Get Directions</span>
+          </a>
+
+          <!-- One-Tap Save the Date (.ics) -->
+          <button type="button" onclick="downloadICS()"
+                  class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-royal-cream text-royal-maroon border border-royal-gold font-semibold text-xs uppercase tracking-wider hover:bg-royal-gold/20 active:scale-95 transition">
+            <svg class="w-4 h-4 text-royal-goldDark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/>
+            </svg>
+            <span data-i18n="saveDateBtn">Save the Date (.ics)</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Interactive RSVP & Blessings Card -->
+      <div class="bg-royal-cream/95 rounded-3xl p-6 border border-royal-gold/50 shadow-md">
+        <div class="text-center mb-4">
+          <span data-i18n="rsvpSub" class="text-[10px] uppercase tracking-[0.22em] text-royal-crimson font-bold">
+            Shower Your Love
+          </span>
+          <h3 data-i18n="rsvpTitle" class="font-display text-xl font-bold text-royal-maroon mt-0.5">
+            Send Blessings &amp; RSVP
+          </h3>
+        </div>
+
+        <form id="rsvp-form" onsubmit="handleRSVP(event)" class="space-y-3">
+          <div>
+            <input type="text" id="guest-name" required
+                   placeholder="Your Full Name"
+                   data-i18n-placeholder="namePlaceholder"
+                   class="w-full px-4 py-2.5 rounded-xl bg-white border border-royal-gold/45 text-sm text-royal-charcoal focus:outline-none focus:border-royal-maroon" />
+          </div>
+
+          <div class="grid grid-cols-2 gap-2.5">
+            <select id="guest-attending" class="w-full px-3 py-2.5 rounded-xl bg-white border border-royal-gold/45 text-xs font-medium text-royal-charcoal focus:outline-none focus:border-royal-maroon">
+              <option value="joyfully" data-i18n="optJoyfully">Joyfully Attending</option>
+              <option value="blessings" data-i18n="optBlessings">Sending Warm Blessings</option>
+            </select>
+            <select id="guest-count" class="w-full px-3 py-2.5 rounded-xl bg-white border border-royal-gold/45 text-xs font-medium text-royal-charcoal focus:outline-none focus:border-royal-maroon">
+              <option value="1">1 Guest</option>
+              <option value="2" selected>2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4+">4+ Family</option>
+            </select>
+          </div>
+
+          <div>
+            <textarea id="guest-wish" rows="2"
+                      placeholder="Write a warm blessing for Aishwarya & Rupesh..."
+                      data-i18n-placeholder="wishPlaceholder"
+                      class="w-full px-4 py-2.5 rounded-xl bg-white border border-royal-gold/45 text-sm text-royal-charcoal focus:outline-none focus:border-royal-maroon"></textarea>
+          </div>
+
+          <button type="submit"
+                  class="w-full py-3 rounded-full bg-gradient-to-r from-royal-maroon via-royal-crimson to-royal-maroon text-royal-champagne font-semibold text-xs uppercase tracking-[0.16em] shadow-md hover:brightness-110 active:scale-[0.99] transition">
+            <span data-i18n="sendBlessingBtn">Send Blessings ✨</span>
+          </button>
+        </form>
+
+        <!-- Confirmation Message Box (Hidden until submitted) -->
+        <div id="rsvp-success" class="hidden mt-4 p-4 rounded-2xl bg-royal-maroon text-center text-white border border-royal-gold">
+          <p class="font-display text-base text-royal-champagne font-bold" id="rsvp-thanks-title">Dhanyawad! ✨</p>
+          <p class="font-serif text-sm text-royal-ivory/95 mt-1" id="rsvp-thanks-msg">
+            Your love and blessings mean the world to Aishwarya &amp; Rupesh!
+          </p>
+        </div>
+      </div>
+
+      <!-- Closing Family Signature Footer -->
+      <footer class="px-4 pt-6 pb-4 text-center">
+        <div class="flex items-center justify-center gap-3 mb-4">
+          <span class="h-[1px] w-14 bg-gradient-to-r from-transparent to-royal-gold"></span>
+          <span class="text-royal-gold text-lg">❖</span>
+          <span class="h-[1px] w-14 bg-gradient-to-l from-transparent to-royal-gold"></span>
+        </div>
+
+        <p data-i18n="closingLine" class="font-display text-lg sm:text-xl font-bold text-royal-maroon leading-snug">
+          With love, the Hampalle &amp; Kadge families
+        </p>
+        <p data-i18n="footerSub" class="font-serif italic text-sm text-royal-charcoal/75 mt-1.5">
+          We eagerly await your gracious presence to bless the couple.
+        </p>
+
+        <div class="mt-5 inline-block px-4 py-1.5 rounded-full bg-royal-maroon/5 border border-royal-gold/35 text-[11px] font-semibold tracking-widest text-royal-maroon">
+          #AishwaryaWedsRupesh • 27.12.2026
+        </div>
+      </footer>
+    </section>
+
+    <!-- =========================================================
+         SLEEK STICKY BOTTOM NAVIGATION BAR (Home | Our Story | Events | Venue & RSVP)
+    ========================================================== -->
+    <nav aria-label="Quick Section Navigation"
+         class="fixed bottom-3 left-1/2 -translate-x-1/2 z-40 w-[calc(100%-24px)] max-w-[456px] bg-royal-maroon/95 backdrop-blur-md border border-royal-gold/55 rounded-full px-2 py-1.5 shadow-2xl flex items-center justify-around">
+      <a href="#sec-home" data-nav="sec-home" class="nav-pill flex flex-col items-center justify-center px-3 py-1 rounded-full text-[11px] font-semibold text-royal-maroon bg-royal-gold transition-all">
+        <span data-i18n="navHome">Home</span>
+      </a>
+      <a href="#sec-story" data-nav="sec-story" class="nav-pill flex flex-col items-center justify-center px-3 py-1 rounded-full text-[11px] font-semibold text-royal-champagne/85 hover:text-white transition-all">
+        <span data-i18n="navStory">Our Story</span>
+      </a>
+      <a href="#sec-events" data-nav="sec-events" class="nav-pill flex flex-col items-center justify-center px-3 py-1 rounded-full text-[11px] font-semibold text-royal-champagne/85 hover:text-white transition-all">
+        <span data-i18n="navEvents">Events</span>
+      </a>
+      <a href="#sec-venue" data-nav="sec-venue" class="nav-pill flex flex-col items-center justify-center px-3 py-1 rounded-full text-[11px] font-semibold text-royal-champagne/85 hover:text-white transition-all">
+        <span data-i18n="navVenue">Venue &amp; RSVP</span>
+      </a>
+    </nav>
+
+  </main>
+
+  <!-- Toast Notification Box (Replaces alert()) -->
+  <div id="toast-box" class="fixed top-16 left-1/2 -translate-x-1/2 z-50 px-5 py-2.5 rounded-full bg-royal-maroon text-royal-champagne text-xs font-semibold shadow-2xl border border-royal-gold opacity-0 pointer-events-none transition-opacity duration-300">
+    Calendar invite downloaded!
+  </div>
+
+  <!-- =========================================================
+       JAVASCRIPT: I18N, CAROUSEL, COUNTDOWN, ICS, RSVP & PETALS
+  ========================================================== -->
+  <script>
+    /* 1. TRI-LINGUAL TRANSLATION DICTIONARY (English / हिंदी / Hinglish) */
+    const translations = {
+      en: {
+        ourSongBtn: "Our Song",
+        sacredInvocation: "|| Shree Ganeshaya Namah ||",
+        weddingInviteTag: "Wedding Invitation",
+        togetherWithFamilies: "Together with their beloved families",
+        brideName: "Aishwarya",
+        groomName: "Rupesh",
+        heroDate: "Sunday, 27 December 2026",
+        heroPheras: "Sacred Pheras at 12:35 PM • Salai Mandapam",
+        countdownLabel: "Counting Down To Sacred Pheras",
+        days: "Days",
+        hours: "Hours",
+        mins: "Mins",
+        secs: "Secs",
+        familySub: "With Heavenly Blessings",
+        familyHeading: "Two Souls, Two Families",
+        inviteIntro: "With the blessings of the Almighty and our elders, we joyfully invite you to grace the auspicious union of",
+        brideLabel: "The Bride",
+        brideFullName: "Aishwarya",
+        brideParents: 'Daughter of <strong class="font-semibold text-royal-maroon">Kusum &amp; Rajeshwar Hampalle</strong>',
+        groomLabel: "The Groom",
+        groomFullName: "Rupesh",
+        groomParents: 'Son of <strong class="font-semibold text-royal-maroon">Sheela &amp; Ramakant Kadge</strong>',
+        memoriesSub: "Captured Moments",
+        ourStoryTitle: "Our Story",
+        caption1: '"In each other\'s eyes, we found our home within."',
+        caption2: '"Wrapped in warmth, laughter, and endless grace."',
+        caption3: '"From serene hills to the sacred mandap — 27.12.2026."',
+        itinerarySub: "Auspicious Celebrations",
+        eventsHeading: "Wedding Festivities",
+        venueBadge: 'All ceremonies hosted at <strong class="text-royal-maroon">Salai Mandapam</strong>',
+        day1Date: "Saturday, 26 Dec 2026",
+        day2Date: "Sunday, 27 Dec 2026",
+        event1Title: "Carnival",
+        event1Desc: "An afternoon of vibrant music, laughter, games & joyous celebrations to kick off the wedding festivities.",
+        dress1: "Wear Pink",
+        event2Title: "Haldi",
+        event2Desc: "Marigold blooms, sacred turmeric blessings, and dhol beats as we shower the bride & groom with golden glow.",
+        dress2: "Wear Yellow & Green Kurta",
+        event3Title: "Baraat & Pheras",
+        event3Desc: "A royal Baraat procession followed by the sacred Vedic Pheras around the holy fire as Aishwarya & Rupesh unite forever.",
+        dress3: "Festive Red & Golden",
+        venueShort: "Salai Mandapam",
+        venueSub: "Wedding Venue",
+        venueFullTitle: "Salai Mandapam",
+        venueNote: "Tap below for step-by-step navigation to the celebration venue",
+        openMapsBtn: "Get Directions",
+        saveDateBtn: "Save the Date (.ics)",
+        rsvpSub: "Shower Your Love",
+        rsvpTitle: "Send Blessings & RSVP",
+        namePlaceholder: "Your Full Name",
+        wishPlaceholder: "Write a warm blessing for Aishwarya & Rupesh...",
+        optJoyfully: "Joyfully Attending",
+        optBlessings: "Sending Warm Blessings",
+        sendBlessingBtn: "Send Blessings ✨",
+        closingLine: "With love, the Hampalle & Kadge families",
+        footerSub: "We eagerly await your gracious presence to bless the couple.",
+        navHome: "Home",
+        navStory: "Our Story",
+        navEvents: "Events",
+        navVenue: "Venue & RSVP"
+      },
+      hi: {
+        ourSongBtn: "हमारा गीत",
+        sacredInvocation: "|| श्री गणेशाय नमः ||",
+        weddingInviteTag: "शुभ विवाह निमंत्रण",
+        togetherWithFamilies: "अपने स्नेही परिवारों के संग",
+        brideName: "ऐश्वर्या",
+        groomName: "रुपेश",
+        heroDate: "रविवार, 27 दिसम्बर 2026",
+        heroPheras: "शुभ फेरे: दोपहर 12:35 बजे • सलाई मंडपम",
+        countdownLabel: "शुभ फेरों की मधुर प्रतीक्षा",
+        days: "दिन",
+        hours: "घंटे",
+        mins: "मिनट",
+        secs: "सेकंड",
+        familySub: "ईश्वर के आशीर्वाद से",
+        familyHeading: "दो आत्माएं, दो परिवार",
+        inviteIntro: "ईश्वर की असीम कृपा एवं बड़ों के आशीर्वाद से, हम आपको इस पावन परिणय सूत्र में सादर आमंत्रित करते हैं",
+        brideLabel: "आयुष्मती (वधू)",
+        brideFullName: "ऐश्वर्या",
+        brideParents: '<strong class="font-semibold text-royal-maroon">कुसुम एवं राजेश्वर हम्पल्ले</strong> की सुपुत्री',
+        groomLabel: "चिरंजीवी (वर)",
+        groomFullName: "रुपेश",
+        groomParents: '<strong class="font-semibold text-royal-maroon">शीला एवं रमाकांत कडगे</strong> के सुपुत्र',
+        memoriesSub: "मधुर स्मृतियाँ",
+        ourStoryTitle: "हमारी कहानी",
+        caption1: '"एक-दूसरे की आँखों में हमें अपना घर मिल गया।"',
+        caption2: '"स्नेह, मुस्कान और अटूट साथ की एक प्यारी झलक।"',
+        caption3: '"वादियों की सुंदरता से पावन मंडप तक — 27.12.2026।"',
+        itinerarySub: "मांगलिक कार्यक्रम",
+        eventsHeading: "विवाह समारोह",
+        venueBadge: 'सभी मांगलिक कार्यक्रम <strong class="text-royal-maroon">सलाई मंडपम</strong> में संपन्न होंगे',
+        day1Date: "शनिवार, 26 दिसम्बर 2026",
+        day2Date: "रविवार, 27 दिसम्बर 2026",
+        event1Title: "कार्निवल (Carnival)",
+        event1Desc: "संगीत, हँसी-खुशी, खेल और उमंग से भरी एक शानदार दोपहर जो उत्सव की शुरुआत करेगी।",
+        dress1: "गुलाबी परिधान (Wear Pink)",
+        event2Title: "हल्दी समारोह",
+        event2Desc: "गेंदे के फूलों की महक, ढोल की थाप और शुभ हल्दी के रंगों संग वर-वधू को आशीर्वाद।",
+        dress2: "पीला और हरा कुर्ता",
+        event3Title: "बारात एवं शुभ फेरे",
+        event3Desc: "शाही बारात के स्वागत के पश्चात पावन अग्नि के समक्ष ऐश्वर्या और रुपेश के शुभ सात फेरे।",
+        dress3: "उत्सवी लाल और सुनहरा",
+        venueShort: "सलाई मंडपम",
+        venueSub: "विवाह स्थल",
+        venueFullTitle: "सलाई मंडपम",
+        venueNote: "विवाह स्थल का मार्ग देखने के लिए नीचे दिए बटन पर क्लिक करें",
+        openMapsBtn: "गूगल मैप्स दिशा",
+        saveDateBtn: "तारीख सहेजें (.ics)",
+        rsvpSub: "अपना स्नेह भेजें",
+        rsvpTitle: "आशीर्वाद एवं उपस्थिति संदेश",
+        namePlaceholder: "आपका शुभ नाम",
+        wishPlaceholder: "ऐश्वर्या और रुपेश के लिए शुभकामनाएं लिखें...",
+        optJoyfully: "सपरिवार उपस्थित रहेंगे",
+        optBlessings: "हार्दिक शुभकामनाएं भेज रहे हैं",
+        sendBlessingBtn: "आशीर्वाद भेजें ✨",
+        closingLine: "स्नेह सहित, हम्पल्ले एवं कडगे परिवार",
+        footerSub: "वर-वधू को आशीर्वाद देने हेतु आपकी गरिमामयी उपस्थिति प्रार्थनीय है।",
+        navHome: "मुख्य पृष्ठ",
+        navStory: "हमारी कहानी",
+        navEvents: "कार्यक्रम",
+        navVenue: "स्थल व RSVP"
+      },
+      hg: {
+        ourSongBtn: "Our Song",
+        sacredInvocation: "|| Shree Ganeshaya Namah ||",
+        weddingInviteTag: "Shadi Ka Bulawa",
+        togetherWithFamilies: "Apne pyaare parivaaron ke sang",
+        brideName: "Aishwarya",
+        groomName: "Rupesh",
+        heroDate: "Sunday, 27 December 2026",
+        heroPheras: "Sacred Pheras: 12:35 PM • Salai Mandapam",
+        countdownLabel: "Shubh Pheron Ka Countdown",
+        days: "Din",
+        hours: "Ghante",
+        mins: "Mins",
+        secs: "Secs",
+        familySub: "Buzurgon Ke Aashirwad Se",
+        familyHeading: "Do Dil, Do Parivaar",
+        inviteIntro: "Bhagwan ke aashirwad aur badon ki duaaon ke saath, hum aapko dil se invite karte hain",
+        brideLabel: "Dulhan",
+        brideFullName: "Aishwarya",
+        brideParents: 'Beti <strong class="font-semibold text-royal-maroon">Kusum &amp; Rajeshwar Hampalle</strong> ki',
+        groomLabel: "Dulha",
+        groomFullName: "Rupesh",
+        groomParents: 'Bete <strong class="font-semibold text-royal-maroon">Sheela &amp; Ramakant Kadge</strong> ke',
+        memoriesSub: "Khaas Pal",
+        ourStoryTitle: "Hamari Kahani",
+        caption1: '"Ek-doosre ki aankhon mein humein apna ghar mil gaya."',
+        caption2: '"Pyaar, hansi aur ek-doosre ke saath ka sukoon."',
+        caption3: '"Serene hills se lekar pavitra mandap tak — 27.12.2026."',
+        itinerarySub: "Shubh Karyakram",
+        eventsHeading: "Wedding Functions",
+        venueBadge: 'Saare functions <strong class="text-royal-maroon">Salai Mandapam</strong> mein honge',
+        day1Date: "Saturday, 26 Dec 2026",
+        day2Date: "Sunday, 27 Dec 2026",
+        event1Title: "Carnival",
+        event1Desc: "Masti, music, games aur dher saari khushiyon bhari dopahar jo shadi ke jashn ki shuruat karegi.",
+        dress1: "Wear Pink",
+        event2Title: "Haldi",
+        event2Desc: "Gende ke phool, dhol ki thaap aur shubh haldi ke rangon ke saath dulha-dulhan ko aashirwad.",
+        dress2: "Wear Yellow & Green Kurta",
+        event3Title: "Baraat & Pheras",
+        event3Desc: "Shandaar Baraat ke baad pavitra agni ke saamne Aishwarya aur Rupesh ke shubh phere.",
+        dress3: "Festive Red & Golden",
+        venueShort: "Salai Mandapam",
+        venueSub: "Wedding Venue",
+        venueFullTitle: "Salai Mandapam",
+        venueNote: "Venue ka rasta dekhne ke liye neeche Get Directions par tap karein",
+        openMapsBtn: "Get Directions",
+        saveDateBtn: "Save the Date (.ics)",
+        rsvpSub: "Apna Pyaar Bhejein",
+        rsvpTitle: "Aashirwad & RSVP",
+        namePlaceholder: "Aapka Poora Naam",
+        wishPlaceholder: "Aishwarya & Rupesh ke liye apni wishes likhein...",
+        optJoyfully: "Zaroor Aayenge",
+        optBlessings: "Dil Se Blessings Bhej Rahe Hain",
+        sendBlessingBtn: "Blessings Bhejein ✨",
+        closingLine: "With love, the Hampalle & Kadge families",
+        footerSub: "Aapki presence hamare liye sabse bada aashirwad hogi.",
+        navHome: "Home",
+        navStory: "Our Story",
+        navEvents: "Events",
+        navVenue: "Venue & RSVP"
+      }
+    };
+
+    function setLanguage(lang) {
+      const dict = translations[lang] || translations.en;
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) {
+          el.innerHTML = dict[key];
+        }
+      });
+
+      document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+        const key = el.getAttribute('data-i18n-placeholder');
+        if (dict[key]) {
+          el.setAttribute('placeholder', dict[key]);
+        }
+      });
+
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.remove('bg-royal-gold', 'text-royal-maroon', 'shadow');
+        btn.classList.add('text-royal-champagne/85');
+      });
+      const activeBtn = document.getElementById(`btn-lang-${lang}`);
+      if (activeBtn) {
+        activeBtn.classList.add('bg-royal-gold', 'text-royal-maroon', 'shadow');
+        activeBtn.classList.remove('text-royal-champagne/85');
+      }
+    }
+
+    /* 2. LIVE COUNTDOWN TIMER TO DEC 27, 2026 AT 12:35 PM IST */
+    function updateCountdown() {
+      const targetDate = new Date('2026-12-27T12:35:00+05:30').getTime();
+      const now = new Date().getTime();
+      const diff = targetDate - now;
+
+      if (diff <= 0) {
+        document.getElementById('cd-days').textContent = '00';
+        document.getElementById('cd-hours').textContent = '00';
+        document.getElementById('cd-mins').textContent = '00';
+        document.getElementById('cd-secs').textContent = '00';
+        return;
+      }
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const mins = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+      const secs = Math.floor((diff % (1000 * 60)) / 1000);
+
+      document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+      document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+      document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
+      document.getElementById('cd-secs').textContent = String(secs).padStart(2, '0');
+    }
+    setInterval(updateCountdown, 1000);
+    updateCountdown();
+
+    /* 3. "OUR STORY" TOUCH-SWIPE & BUTTON 3-PHOTO CAROUSEL */
+    let currentSlide = 0;
+    const totalSlides = 3;
+    const track = document.getElementById('carousel-track');
+    const dots = document.querySelectorAll('.carousel-dot');
+
+    function updateCarousel() {
+      track.style.transform = `translateX(-${currentSlide * 100}%)`;
+      dots.forEach((dot, idx) => {
+        if (idx === currentSlide) {
+          dot.classList.remove('w-2', 'bg-royal-gold/55');
+          dot.classList.add('w-6', 'bg-royal-maroon');
+        } else {
+          dot.classList.remove('w-6', 'bg-royal-maroon');
+          dot.classList.add('w-2', 'bg-royal-gold/55');
+        }
+      });
+    }
+
+    function moveSlide(step) {
+      currentSlide = (currentSlide + step + totalSlides) % totalSlides;
+      updateCarousel();
+    }
+
+    function goToSlide(index) {
+      currentSlide = index;
+      updateCarousel();
+    }
+
+    // Touch Swipe Support for Mobile Phones (Horizontal swipe only; never blocks vertical scroll)
+    const carouselEl = document.getElementById('story-carousel');
+    let touchStartX = 0;
+    let touchStartY = 0;
+
+    carouselEl.addEventListener('touchstart', (e) => {
+      touchStartX = e.changedTouches[0].screenX;
+      touchStartY = e.changedTouches[0].screenY;
+    }, { passive: true });
+
+    carouselEl.addEventListener('touchend', (e) => {
+      const touchEndX = e.changedTouches[0].screenX;
+      const touchEndY = e.changedTouches[0].screenY;
+      const diffX = touchStartX - touchEndX;
+      const diffY = touchStartY - touchEndY;
+
+      if (Math.abs(diffX) > 40 && Math.abs(diffX) > Math.abs(diffY)) {
+        if (diffX > 0) {
+          moveSlide(1);
+        } else {
+          moveSlide(-1);
+        }
+      }
+    }, { passive: true });
+
+    /* 4. SCROLL SPY FOR BOTTOM NAVIGATION PILLS */
+    const sectionIds = ['sec-home', 'sec-story', 'sec-events', 'sec-venue'];
+    const navPills = document.querySelectorAll('.nav-pill');
+
+    function updateActiveNav() {
+      let currentActive = 'sec-home';
+      const scrollPos = window.scrollY + 180;
+
+      sectionIds.forEach(id => {
+        const sec = document.getElementById(id);
+        if (sec && sec.offsetTop <= scrollPos) {
+          currentActive = id;
+        }
+      });
+
+      navPills.forEach(pill => {
+        if (pill.getAttribute('data-nav') === currentActive) {
+          pill.classList.add('bg-royal-gold', 'text-royal-maroon');
+          pill.classList.remove('text-royal-champagne/85');
+        } else {
+          pill.classList.remove('bg-royal-gold', 'text-royal-maroon');
+          pill.classList.add('text-royal-champagne/85');
+        }
+      });
+    }
+    window.addEventListener('scroll', updateActiveNav, { passive: true });
+
+    /* 5. ONE-TAP .ICS CALENDAR DOWNLOAD ("SAVE THE DATE") */
+    function downloadICS() {
+      const icsContent = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//Aishwarya & Rupesh Wedding//EN',
+        'BEGIN:VEVENT',
+        'DTSTART:20261227T070500Z',
+        'DTEND:20261227T113000Z',
+        'SUMMARY:Aishwarya & Rupesh Wedding - Sacred Pheras',
+        'DESCRIPTION:Join the Hampalle & Kadge families to celebrate the wedding of Aishwarya & Rupesh! Pheras at 12:35 PM. Maps: https://maps.app.goo.gl/rTPtxMGwjvetcbce9?g_st=ic',
+        'LOCATION:Salai Mandapam',
+        'END:VEVENT',
+        'END:VCALENDAR'
+      ].join('\r\n');
+
+      const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.setAttribute('download', 'Aishwarya_Rupesh_Wedding_27Dec2026.ics');
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+
+      showToast('Calendar invite saved! ✨');
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast-box');
+      toast.textContent = msg;
+      toast.classList.remove('opacity-0');
+      toast.classList.add('opacity-100');
+      setTimeout(() => {
+        toast.classList.remove('opacity-100');
+        toast.classList.add('opacity-0');
+      }, 2800);
+    }
+
+    /* 6. INTERACTIVE RSVP & CELEBRATORY PETAL BURST */
+    function handleRSVP(e) {
+      e.preventDefault();
+      const name = document.getElementById('guest-name').value.trim();
+      const status = document.getElementById('guest-attending').value;
+      const successBox = document.getElementById('rsvp-success');
+      const thanksTitle = document.getElementById('rsvp-thanks-title');
+      const thanksMsg = document.getElementById('rsvp-thanks-msg');
+
+      thanksTitle.textContent = `Dhanyawad, ${name}! ✨`;
+      thanksMsg.textContent = status === 'joyfully'
+        ? 'We are thrilled to welcome you to Salai Mandapam on 26–27 Dec 2026!'
+        : 'Thank you for showering Aishwarya & Rupesh with your warm blessings!';
+
+      successBox.classList.remove('hidden');
+      document.getElementById('rsvp-form').reset();
+      triggerCelebrationBurst();
+      showToast('Blessings sent with love! 💖');
+    }
+
+    /* 7. AMBIENT FLOATING ROSE PETALS & GOLD SPARKLES CANVAS */
+    const canvas = document.getElementById('petals-canvas');
+    const ctx = canvas.getContext('2d');
+    let petals = [];
+
+    function resizeCanvas() {
+      canvas.width = Math.min(window.innerWidth, 480);
+      canvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    function createPetal(isBurst = false) {
+      const colors = [
+        'rgba(212, 175, 55, 0.42)',
+        'rgba(225, 112, 130, 0.36)',
+        'rgba(243, 229, 171, 0.45)',
+        'rgba(190, 49, 68, 0.30)'
+      ];
+      return {
+        x: isBurst ? canvas.width / 2 + (Math.random() - 0.5) * 140 : Math.random() * canvas.width,
+        y: isBurst ? canvas.height * 0.65 : -15,
+        size: Math.random() * 5 + 3.5,
+        speedY: isBurst ? (Math.random() * -4 - 1.5) : (Math.random() * 0.9 + 0.4),
+        speedX: (Math.random() - 0.5) * (isBurst ? 5 : 0.7),
+        gravity: isBurst ? 0.12 : 0,
+        angle: Math.random() * Math.PI * 2,
+        spin: (Math.random() - 0.5) * 0.04,
+        color: colors[Math.floor(Math.random() * colors.length)],
+        isBurst
+      };
+    }
+
+    for (let i = 0; i < 16; i++) {
+      const p = createPetal(false);
+      p.y = Math.random() * canvas.height;
+      petals.push(p);
+    }
+
+    function triggerCelebrationBurst() {
+      for (let i = 0; i < 36; i++) {
+        petals.push(createPetal(true));
+      }
+    }
+
+    function animatePetals() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      for (let i = petals.length - 1; i >= 0; i--) {
+        const p = petals[i];
+        p.speedY += p.gravity;
+        p.y += p.speedY;
+        p.x += p.speedX + Math.sin(p.angle) * 0.35;
+        p.angle += p.spin;
+
+        ctx.save();
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.angle);
+        ctx.fillStyle = p.color;
+        ctx.beginPath();
+        ctx.ellipse(0, 0, p.size, p.size * 0.58, 0, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+
+        if (p.y > canvas.height + 20) {
+          if (p.isBurst) {
+            petals.splice(i, 1);
+          } else {
+            petals[i] = createPetal(false);
+          }
+        }
+      }
+      requestAnimationFrame(animatePetals);
+    }
+    animatePetals();
+  </script>
+</body>
+</html>
